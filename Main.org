@@ -245,6 +245,9 @@
 
 ** Other publications
 
+   - *Usages du sol et prix de la terre.*. /Habilitation à
+     Diriger des Recherches,/ /Université de Bourgogne
+     Europe/, 2026, [ [[file:doc/MS_HDR.pdf][file]] ]
    - *Préserver la qualité des sols: Vers un référentiel
      d’indicateurs.* (avec Isabelle Cousin, Maylis
      Desrousseaux, Sophie Leenhardt et autres). /Expertise
@@ -276,16 +279,19 @@
 
   - 2026 :: *emLab seminar* (April, Santa Barbara, USA) ;
     *Acclimate workshop* (September, Regnéville-sur-Mer,
-    France).
+    France) ; *Journées de Recherches en Sciences Sociales*
+    (December, Poitiers, France) ; *Metaprogramme CLIMAE*
+    (December, Lyon, France).
   - 2025 :: *Jeudis Expertise Vigne & Vin* (April, Dijon, France) ;
     *Colloque OMISEP* (June, Marseille, France) ; *Conseil
     scientifique FNSAFER* (October, Paris, France) ; *Conférence
     Chaire UNESCO* (November, Dijon, France) ; *Séminaire FAR*
     (November, Paris, France).
-  - 2024 :: *Séminaire FAR* (June, Paris, France) ; *Séminaire INED*
-    (June, Paris, France) ; *Final Meeting SERENA* (October, Orléans,
-    France) ; *Journées de Recherches en Sciences Sociales* (December,
-    Reims, France).
+  - 2024 :: *Séminaire FAR* (June, Paris, France) ;
+    *Séminaire INED* (June, Paris, France) ; *Final Meeting
+    SERENA* (October, Orléans, France) ; *Journées de
+    Recherches en Sciences Sociales* (December, Reims,
+    France).
   - 2023 :: *AERE@AEE* (February, New York, USA) ; *Spatial
     Econometrics Workshop* (May, Dijon, France) ; *Journées PSAE*
     (June, Paris, France) *Journées d'Étude des Sols* (June, Dijon,
@@ -301,18 +307,19 @@
     France) ; *Journées Recherches en Sciences Sociales* (December,
     Toulouse, France)
   - 2020 :: *Séminaire Vigne et Vins* (March, Dijon, France).
-  - 2019 :: *World Conference on Natural Resource Modeling* (May,
-    Montréal, Canada) ; *Transmission du Patrimoine Viticole en
-    Bourgogne* (June, Beaune, France)
+  - 2019 :: *World Conference on Natural Resource Modeling*
+    (May, Montréal, Canada) ; *Transmission du Patrimoine
+    Viticole en Bourgogne* (June, Beaune, France)
   - 2018 :: *Séminaire LARESS à l'ESA* (April, Angers, France) ;
     *Journées Ingé plus* (April, Dijon, France).
-  - 2017 :: *Ministère de l'écologie* (March, Paris, France) ;
-    *Séminaire du LEF* (March, Nancy, France) ; *Vineyard Data
-    Quantification Society* (May, Colmar, France) ; *Spatial
-    Econometrics Workshop* (May, Avignon, France) ; *Société Française
-    d'Écologie* (October, Marseille, France) ; *Séminaire du LAMETA*
-    (December, Montpellier, France) ; *Journée du département SAE2*
-    (December, Paris, France).
+  - 2017 :: *Ministère de l'écologie* (March, Paris, France)
+    ; *Séminaire du LEF* (March, Nancy, France) ; *Vineyard
+    Data Quantification Society* (May, Colmar, France) ;
+    *Spatial Econometrics Workshop* (May, Avignon, France) ;
+    *Société Française d'Écologie* (October, Marseille,
+    France) ; *Séminaire du LAMETA* (December, Montpellier,
+    France) ; *Journée du département SAE2* (December,
+    Paris, France).
   - 2015 :: *Salon International de l'Agriculture*
     (February, Paris, France) ; *Wine seminar at Kedge
     School of Business* (May, Bordeaux, France) ; *American
@@ -324,11 +331,10 @@
   - 2014 :: *Global Land Project Science meeting* (March,
     Berlin, Germany) ; *Métaprogramme INRA ACCAF* (December,
     Orléans, France).
-  - 2013 :: *VII Conference of Spatial Econometrics
-    Association* (July, Washington, USA) ; *Internal Seminar
-    CRESE* (October, Besançon, France) ; *Global Change
-    Adaptation* (November, Clermont-Ferrand, France) ;
-    *Journées INRA--SFER--CIRAD* (December, Angers, France).
+  - 2013 :: *Internal Seminar CRESE* (October, Besançon,
+    France) ; *Global Change Adaptation* (November,
+    Clermont-Ferrand, France) ; *Journées INRA--SFER--CIRAD*
+    (December, Angers, France).
   - 2012 :: *Planning, Law and Property Rights* (February, Belfast,
     United Kingdom) ; *Workshop Spatial Econometrics and Statistics*
     (November, Avignon, France) ; *Journées INRA--SFER--CIRAD*
@@ -391,19 +397,22 @@
 
 #+LaTeX: \vspace{.5cm}
 
-   Acta Oeconomica (1), Agricultural Economics (1), American Journal
-   of Agricultural Economics (2), Applied Economics (1), Ecological
-   Economics (2), Économie et Statistique (2), Économie Rurale (3),
-   Environmental Modeling and Assessment (2), Environment and Planning
-   A (1), Environmental and Resource Economics (1), European Review of
-   Agricultural Economics (3), Geoderma (1), International Journal of
-   Geographical Information Science (1), International Journal of
-   Strategic Property Management (1), Journal of Agricultural
-   Economics (1), Journal of Environmental Management (3), Land
-   Economics (1), OENO One (1), Plos One (1), Regional Studies (1),
-   Review of Agricultural, Food and Environmental Studies (2), Revue
-   Économique (1), Revue d'Économie Régionale et Urbaine (3), Spatial
-   Economic Analysis (2), Spatial Statistics (1), Sustainability (1).
+   Acta Oeconomica (1), Agricultural Economics (1), American
+   Journal of Agricultural Economics (2), Applied Economics
+   (1), Ecological Economics (2), Économie et Statistique
+   (2), Économie Rurale (3), Environmental Modeling and
+   Assessment (2), Environment and Planning A (1),
+   Environmental and Resource Economics (1), European Review
+   of Agricultural Economics (3), Food Policy (1), Geoderma
+   (1), International Journal of Geographical Information
+   Science (1), International Journal of Strategic Property
+   Management (1), Journal of Agricultural Economics (1),
+   Journal of Environmental Management (3), Land Economics
+   (1), OENO One (1), Plos One (1), Regional Studies (1),
+   Review of Agricultural, Food and Environmental Studies
+   (2), Revue Économique (1), Revue d'Économie Régionale et
+   Urbaine (3), Spatial Economic Analysis (2), Spatial
+   Statistics (1), Sustainability (1).
 
 #+LaTeX: \vspace{.5cm}
 
@@ -431,8 +440,8 @@
      Spatial Econometrics,
    - *2016, 2018, 2024*: initiation and organization of the CESAER lab
      research days,
-   - *2014--2016*: INRAE collective assessment on
-     artificialized land and artificialization processes,
+   - *2014--2016*: INRAE collective scientific assessment on
+     processes under artificialized land,
    - *2012--2014*: consultant for Inter-Rhône, the wine trade organization of
      the Rhône Valley,
    - *2009--2011*: initiation and organization of the CESAER internal working
