@@ -245,11 +245,11 @@
 
 ** Other publications
 
-   - *Usages du sol et prix de la terre.*. /Habilitation à
+   - *Usages du sol et prix de la terre* /Habilitation à
      Diriger des Recherches,/ /Université de Bourgogne
      Europe/, 2026, [ [[file:doc/MS_HDR.pdf][file]] ]
    - *Préserver la qualité des sols: Vers un référentiel
-     d’indicateurs.* (avec Isabelle Cousin, Maylis
+     d’indicateurs* (avec Isabelle Cousin, Maylis
      Desrousseaux, Sophie Leenhardt et autres). /Expertise
      collective INRAE/, 2025, [ [[https://college-de-france.hal.science/hal-04934694/][link]] ]
    - *Les consommateurs face à l’évolution des Appellations
